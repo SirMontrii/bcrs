@@ -49,6 +49,7 @@ u_rmse, u_mae = np.sqrt(mean_squared_error(test["rating"], u_preds)), mean_absol
 i_rmse, i_mae = np.sqrt(mean_squared_error(test["rating"], i_preds)), mean_absolute_error(test["rating"], i_preds)
 
 print(f"User-Based CF -> RMSE: {u_rmse:.4f} | MAE: {u_mae:.4f}")
+
 print(f"Item-Based CF -> RMSE: {i_rmse:.4f} | MAE: {i_mae:.4f}\n")
 
 # 6. Top-5 Item-Based Recommendations
